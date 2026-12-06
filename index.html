@@ -1,0 +1,835 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="h0">Bruno D. Miranda, PhD · Functional Verification and Embedded Systems</title>
+<meta name="description" content="Bruno Dourado Miranda, PhD in Computer Science (UFSC). Embedded software engineer at John Deere with published research on RL-directed functional verification of multicore processors (ACM TODAES, DAC 2025).">
+<meta name="author" content="Bruno Dourado Miranda">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Bruno D. Miranda, PhD">
+<meta property="og:description" content="PhD in Computer Science (UFSC). Functional verification of multicore processors, embedded and real-time systems.">
+<meta name="theme-color" content="#0e1d36">
+<meta name="keywords" content="Bruno Dourado Miranda, Bruno D. Miranda, functional verification, pre-silicon verification, design verification, EDA, electronic design automation, directed test generation, reinforcement learning, memory consistency, cache coherence, multicore, gem5, real-time systems, FreeRTOS, WCET, embedded systems, UFSC, DAC 2025, ACM TODAES">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://bdouram.github.io/">
+<meta property="og:url" content="https://bdouram.github.io/">
+<meta property="og:site_name" content="Bruno D. Miranda, PhD">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://bdouram.github.io/assets/portrait.jpg">
+<meta property="og:image:alt" content="Portrait of Bruno Dourado Miranda">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Bruno D. Miranda, PhD">
+<meta name="twitter:description" content="Bruno Dourado Miranda, PhD in Computer Science (UFSC). Embedded software engineer at John Deere with published research on RL-directed functional verification of multicore processors (ACM TODAES, DAC 2025).">
+<link rel="alternate" type="text/plain" href="https://bdouram.github.io/llms.txt" title="Plain-text summary for AI agents">
+<link rel="sitemap" type="application/xml" href="https://bdouram.github.io/sitemap.xml">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://bdouram.github.io/#website",
+   "url": "https://bdouram.github.io/",
+   "name": "Bruno D. Miranda, PhD",
+   "inLanguage": [
+    "en-GB",
+    "pt-BR",
+    "es",
+    "ca",
+    "it"
+   ],
+   "publisher": {
+    "@id": "https://bdouram.github.io/#person"
+   }
+  },
+  {
+   "@type": "ProfilePage",
+   "@id": "https://bdouram.github.io/#webpage",
+   "url": "https://bdouram.github.io/",
+   "name": "Bruno D. Miranda, PhD · Functional Verification and Embedded Systems",
+   "isPartOf": {
+    "@id": "https://bdouram.github.io/#website"
+   },
+   "about": {
+    "@id": "https://bdouram.github.io/#person"
+   },
+   "inLanguage": "en-GB",
+   "dateModified": "2026-12-06",
+   "mainEntity": {
+    "@id": "https://bdouram.github.io/#person"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://bdouram.github.io/#person",
+   "name": "Bruno Dourado Miranda",
+   "givenName": "Bruno",
+   "familyName": "Dourado Miranda",
+   "alternateName": [
+    "Bruno D. Miranda",
+    "B. D. Miranda",
+    "Bruno Miranda"
+   ],
+   "honorificSuffix": "PhD",
+   "url": "https://bdouram.github.io/",
+   "image": "https://bdouram.github.io/assets/portrait.jpg",
+   "description": "Computer engineer with a PhD in Computer Science and an MSc in Automation and Systems Engineering from the Federal University of Santa Catarina (UFSC). Doctoral research on pre-silicon functional verification of shared-memory multicore processors using reinforcement-learning-directed test generation, published as first author in ACM TODAES and at the Design Automation Conference (DAC 2025). Embedded software engineer at John Deere's R&D centre in Brazil.",
+   "jobTitle": "Embedded Software Engineer",
+   "worksFor": {
+    "@type": "Organization",
+    "@id": "https://bdouram.github.io/#deere",
+    "name": "Deere & Company",
+    "alternateName": "John Deere",
+    "url": "https://www.deere.com/en-us/"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "São Paulo",
+    "addressCountry": "BR"
+   },
+   "alumniOf": [
+    {
+     "@type": "CollegeOrUniversity",
+     "@id": "https://bdouram.github.io/#ufsc",
+     "name": "Federal University of Santa Catarina (UFSC)",
+     "alternateName": [
+      "Universidade Federal de Santa Catarina",
+      "UFSC"
+     ],
+     "url": "https://ufsc.br/",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Florianópolis",
+      "addressRegion": "SC",
+      "addressCountry": "BR"
+     }
+    },
+    {
+     "@type": "CollegeOrUniversity",
+     "@id": "https://bdouram.github.io/#ucdb",
+     "name": "Dom Bosco Catholic University (UCDB)",
+     "alternateName": [
+      "Universidade Católica Dom Bosco",
+      "UCDB"
+     ],
+     "url": "https://www.ucdb.br/",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Campo Grande",
+      "addressRegion": "MS",
+      "addressCountry": "BR"
+     }
+    }
+   ],
+   "hasCredential": [
+    {
+     "@type": "EducationalOccupationalCredential",
+     "credentialCategory": "degree",
+     "educationalLevel": "Doctoral degree",
+     "name": "PhD in Computer Science",
+     "dateCreated": "2025",
+     "recognizedBy": {
+      "@id": "https://bdouram.github.io/#ufsc"
+     }
+    },
+    {
+     "@type": "EducationalOccupationalCredential",
+     "credentialCategory": "degree",
+     "educationalLevel": "Master's degree",
+     "name": "MSc in Automation and Systems Engineering",
+     "dateCreated": "2021",
+     "recognizedBy": {
+      "@id": "https://bdouram.github.io/#ufsc"
+     }
+    },
+    {
+     "@type": "EducationalOccupationalCredential",
+     "credentialCategory": "degree",
+     "educationalLevel": "Bachelor's degree",
+     "name": "BEng in Computer Engineering",
+     "dateCreated": "2017",
+     "recognizedBy": {
+      "@id": "https://bdouram.github.io/#ucdb"
+     }
+    }
+   ],
+   "award": [
+    "Honourable Mention, Brazilian Computing Society (SBC) Thesis and Dissertation Contest in Computer Architecture and High-Performance Computing (SSCAD-CTD), for the doctoral thesis"
+   ],
+   "knowsAbout": [
+    "Functional verification",
+    "Pre-silicon verification",
+    "Design verification",
+    "Electronic Design Automation (EDA)",
+    "Directed test generation",
+    "Constrained-random test generation",
+    "Coverage-driven verification",
+    "Reinforcement learning",
+    "Deep Q-Network (DQN)",
+    "Memory consistency models",
+    "Cache coherence",
+    "MESI",
+    "MOESI",
+    "Multicore processors",
+    "Shared-memory multiprocessors",
+    "Computer architecture",
+    "gem5 simulator",
+    "ARMv8",
+    "SPARC",
+    "Networks-on-chip",
+    "Real-time systems",
+    "Worst-case response time analysis",
+    "WCET analysis",
+    "Probabilistic timing analysis (MBPTA)",
+    "FreeRTOS",
+    "ARM Cortex-M",
+    "Embedded systems",
+    "Embedded software",
+    "Software validation",
+    "CAN bus",
+    "OBD-II",
+    "C",
+    "C++",
+    "Python"
+   ],
+   "knowsLanguage": [
+    {
+     "@type": "Language",
+     "name": "Portuguese",
+     "alternateName": "pt"
+    },
+    {
+     "@type": "Language",
+     "name": "English",
+     "alternateName": "en"
+    },
+    {
+     "@type": "Language",
+     "name": "Spanish",
+     "alternateName": "es"
+    }
+   ],
+   "identifier": [
+    {
+     "@type": "PropertyValue",
+     "propertyID": "ORCID",
+     "value": "0000-0002-2264-1357"
+    }
+   ],
+   "sameAs": [
+    "https://www.linkedin.com/in/bdouram",
+    "https://orcid.org/0000-0002-2264-1357",
+    "http://lattes.cnpq.br/8349617295916200"
+   ]
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://bdouram.github.io/#deere",
+   "name": "Deere & Company",
+   "alternateName": "John Deere",
+   "url": "https://www.deere.com/en-us/"
+  },
+  {
+   "@type": "CollegeOrUniversity",
+   "@id": "https://bdouram.github.io/#ufsc",
+   "name": "Federal University of Santa Catarina (UFSC)",
+   "alternateName": [
+    "Universidade Federal de Santa Catarina",
+    "UFSC"
+   ],
+   "url": "https://ufsc.br/",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Florianópolis",
+    "addressRegion": "SC",
+    "addressCountry": "BR"
+   }
+  },
+  {
+   "@type": "CollegeOrUniversity",
+   "@id": "https://bdouram.github.io/#ucdb",
+   "name": "Dom Bosco Catholic University (UCDB)",
+   "alternateName": [
+    "Universidade Católica Dom Bosco",
+    "UCDB"
+   ],
+   "url": "https://www.ucdb.br/",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Campo Grande",
+    "addressRegion": "MS",
+    "addressCountry": "BR"
+   }
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "@id": "https://doi.org/10.1145/3762184",
+   "headline": "A Canonical Test Representation for Verification of Shared-Memory Behavior in Multiprocessor Systems",
+   "author": [
+    {
+     "@id": "https://bdouram.github.io/#person"
+    },
+    {
+     "@type": "Person",
+     "name": "Márcio Castro"
+    },
+    {
+     "@type": "Person",
+     "name": "Luiz C. V. dos Santos"
+    }
+   ],
+   "datePublished": "2025",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@type": "PublicationIssue",
+    "issueNumber": "5",
+    "isPartOf": {
+     "@type": "PublicationVolume",
+     "volumeNumber": "30",
+     "isPartOf": {
+      "@type": "Periodical",
+      "name": "ACM Transactions on Design Automation of Electronic Systems",
+      "alternateName": "TODAES"
+     }
+    }
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Association for Computing Machinery (ACM)"
+   },
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.1145/3762184"
+   },
+   "url": "https://doi.org/10.1145/3762184",
+   "keywords": "functional verification, shared memory, multiprocessor, test generation, reinforcement learning, memory consistency"
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "@id": "https://doi.org/10.1109/DAC63849.2025.11133132",
+   "headline": "Multicore Environment State Representation for Agent-Directed Test Generation",
+   "author": [
+    {
+     "@id": "https://bdouram.github.io/#person"
+    },
+    {
+     "@type": "Person",
+     "name": "Luiz M. V. Pereira"
+    },
+    {
+     "@type": "Person",
+     "name": "Márcio Castro"
+    },
+    {
+     "@type": "Person",
+     "name": "Luiz C. V. dos Santos"
+    }
+   ],
+   "datePublished": "2025",
+   "inLanguage": "en",
+   "pagination": "1-7",
+   "publication": {
+    "@type": "PublicationEvent",
+    "name": "62nd ACM/IEEE Design Automation Conference (DAC)",
+    "location": {
+     "@type": "Place",
+     "name": "San Francisco, CA, USA"
+    }
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "IEEE"
+   },
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.1109/DAC63849.2025.11133132"
+   },
+   "url": "https://doi.org/10.1109/DAC63849.2025.11133132",
+   "keywords": "reinforcement learning, test generation, multicore, state representation, functional verification, gem5"
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "@id": "https://doi.org/10.5753/wperformance.2021.15728",
+   "headline": "Analysis of FreeRTOS Overheads on Periodic Tasks",
+   "author": [
+    {
+     "@id": "https://bdouram.github.io/#person"
+    },
+    {
+     "@type": "Person",
+     "name": "Rômulo Silva de Oliveira"
+    },
+    {
+     "@type": "Person",
+     "name": "Andreu Carminati"
+    }
+   ],
+   "datePublished": "2021",
+   "inLanguage": "en",
+   "pagination": "119-130",
+   "publication": {
+    "@type": "PublicationEvent",
+    "name": "20th Workshop on Performance of Computer and Communication Systems (WPerformance)"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Sociedade Brasileira de Computação (SBC)"
+   },
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5753/wperformance.2021.15728"
+   },
+   "url": "https://doi.org/10.5753/wperformance.2021.15728",
+   "keywords": "FreeRTOS, real-time operating systems, overhead, response time, ARM Cortex-M4"
+  }
+ ]
+}
+</script>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+</head>
+<body class="page-home">
+<a data-i18n="h1" class="skip" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="wrap topbar__inner">
+    <a class="brand" href="./" aria-label="Bruno D. Miranda, home">
+      <span class="brand__mark" aria-hidden="true">BM</span>
+      <span class="brand__text">
+        <span class="brand__name">Bruno D. Miranda<span class="brand__suffix">, PhD</span></span>
+        <span data-i18n="h2" class="brand__role">Verification · Embedded systems</span>
+      </span>
+    </a>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a data-i18n="h3" href="#education" data-section="education">Education</a></li>
+        <li><a data-i18n="h4" href="#experience" data-section="experience">Experience</a></li>
+        <li><a data-i18n="h5" href="research/">Research</a></li>
+        <li><a data-i18n="h6" href="publications/">Publications</a></li>
+        <li><a data-i18n="h7" href="#contact" data-section="contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="topbar__tools">
+      <button class="icon-btn theme-toggle" type="button" aria-label="Toggle colour theme">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path class="sun" d="M12 4V2m0 20v-2m8-8h2M2 12h2m13.66-5.66 1.41-1.41M4.93 19.07l1.41-1.41m0-11.32L4.93 4.93m14.14 14.14-1.41-1.41M12 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path class="moon" d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+      </button>
+      <button class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- ============ Hero ============ -->
+  <section class="hero" id="profile">
+    <div class="wrap hero__grid">
+      <div class="hero__text">
+        <h1>Bruno Dourado Miranda<span class="suffix">, PhD</span></h1>
+        <p data-i18n="h9" class="hero__role">Functional verification · Multicore processors · Embedded systems</p>
+        <p data-i18n="h10" class="hero__lede">
+          Computer engineer with a <b>PhD in Computer Science</b> and an <b>MSc in Automation and Systems Engineering</b>
+          from the Federal University of Santa Catarina (UFSC). Doctoral research on pre-silicon verification of
+          shared-memory multicore designs, using reinforcement learning to steer test generation, published as first
+          author in premier journals and conferences, including <b>ACM TODAES</b> and the <b>Design Automation Conference (DAC)</b>.
+          Currently working on embedded software development and validation at John Deere's R&amp;D centre in Brazil.
+        </p>
+        <div class="hero__actions">
+          <a data-i18n="h11" class="btn btn--primary" href="#experience">Experience <span aria-hidden="true">↓</span></a>
+          <a data-i18n="h12" class="btn" href="#education">Education</a>
+          <a data-i18n="h13" class="btn" href="https://www.linkedin.com/in/bdouram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3v-11Zm6.5 0h3.83v1.5h.05c.53-.95 1.84-1.95 3.79-1.95 4.05 0 4.8 2.5 4.8 5.75v5.7h-4v-5.05c0-1.2-.02-2.75-1.75-2.75-1.75 0-2.02 1.3-2.02 2.65v5.15h-4v-11Z"/></svg> LinkedIn</a>
+        </div>
+      </div>
+      <figure class="hero__photo portrait-frame">
+        <img src="assets/portrait.jpg" alt="Portrait of Bruno Dourado Miranda" width="640" height="800">
+        <figcaption><div class="lang-switch lang-switch--portrait" role="group" aria-label="Language"><button type="button" class="flag" data-lang="en" aria-label="English" title="English" aria-pressed="false"><span class="flag__img"><svg viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M0 0h60v30H0z" fill="#012169"/><path d="M0 0l60 30M60 0 0 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30M60 0 0 30" stroke="#C8102E" stroke-width="2.5"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="6"/></svg></span><span class="flag__code">EN</span></button><button type="button" class="flag" data-lang="pt" aria-label="Português" title="Português" aria-pressed="false"><span class="flag__img"><svg viewBox="0 0 30 20" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M0 0h30v20H0z" fill="#009c3b"/><path d="M15 2.2 27.6 10 15 17.8 2.4 10z" fill="#ffdf00"/><circle cx="15" cy="10" r="4.6" fill="#002776"/><path d="M10.6 9.1c2.9-.7 6.2-.2 8.8 1.5" stroke="#fff" stroke-width=".8" fill="none"/></svg></span><span class="flag__code">PT</span></button><button type="button" class="flag" data-lang="es" aria-label="Español" title="Español" aria-pressed="false"><span class="flag__img"><svg viewBox="0 0 30 20" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M0 0h30v20H0z" fill="#c60b1e"/><path d="M0 5h30v10H0z" fill="#ffc400"/></svg></span><span class="flag__code">ES</span></button><button type="button" class="flag" data-lang="ca" aria-label="Català" title="Català" aria-pressed="false"><span class="flag__img"><svg viewBox="0 0 30 20" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M0 0h30v20H0z" fill="#fcdd09"/><path d="M0 2.22h30v2.22H0zM0 6.67h30v2.22H0zM0 11.11h30v2.22H0zM0 15.56h30v2.22H0z" fill="#da121a"/></svg></span><span class="flag__code">CA</span></button><button type="button" class="flag" data-lang="it" aria-label="Italiano" title="Italiano" aria-pressed="false"><span class="flag__img"><svg viewBox="0 0 30 20" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M0 0h10v20H0z" fill="#009246"/><path d="M10 0h10v20H10z" fill="#fff"/><path d="M20 0h10v20H20z" fill="#ce2b37"/></svg></span><span class="flag__code">IT</span></button></div></figcaption>
+      </figure>
+    </div>
+    <div class="wrap">
+      <ul class="hero__titles" aria-label="Degrees">
+        <li>
+          <a class="title-card title-card--lead" href="research/#doctorate">
+            <span class="title-card__head">
+              <span class="title-card__name"><span data-i18n="hc1a" class="title-card__abbr">PhD</span><span class="title-card__medal" aria-label="Honourable Mention, Brazilian Computing Society"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 15a5.5 5.5 0 1 0 0-11 5.5 5.5 0 0 0 0 11Z M8.6 13.8 7.5 21l4.5-2.3 4.5 2.3-1.1-7.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="h15" class="title-card__tip" role="tooltip"><b>Honourable Mention</b><br>Brazilian Computing Society</span></span></span>
+              <span class="title-card__year">2025</span>
+            </span>
+            <span data-i18n="hc1f" class="title-card__v">Computer Science</span>
+            <span data-i18n="hc1s" class="title-card__s">Federal University of Santa Catarina</span>
+            <span class="title-card__foot">
+              <span data-i18n="hc1m" class="title-card__more">Read more →</span>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="title-card" href="research/#masters">
+            <span class="title-card__head">
+              <span data-i18n="hc2a" class="title-card__abbr">MSc</span>
+              <span class="title-card__year">2021</span>
+            </span>
+            <span data-i18n="hc2f" class="title-card__v">Automation and Systems Engineering</span>
+            <span data-i18n="hc2s" class="title-card__s">Federal University of Santa Catarina</span>
+            <span class="title-card__foot">
+              <span data-i18n="hc2m" class="title-card__more">Read more →</span>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="title-card" href="research/#undergraduate">
+            <span class="title-card__head">
+              <span data-i18n="hc3a" class="title-card__abbr">BEng</span>
+              <span class="title-card__year">2017</span>
+            </span>
+            <span data-i18n="hc3f" class="title-card__v">Computer Engineering</span>
+            <span data-i18n="hc3s" class="title-card__s">Dom Bosco Catholic University</span>
+            <span class="title-card__foot">
+              <span data-i18n="hc3m" class="title-card__more">Read more →</span>
+            </span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ Education ============ -->
+  <section class="section" id="education">
+    <div class="wrap">
+      <header class="section__head">
+        <p data-i18n="h27" class="kicker">Education</p>
+        <h2 data-i18n="h28">Academic background</h2>
+        <p data-i18n="h29" class="section__intro">From computer engineering to the verification of multicore processors.</p>
+      </header>
+
+      <div class="edu">
+        <article class="degree degree--lead" data-href="research/#doctorate">
+          <div class="degree__side">
+            <span data-i18n="h30" class="degree__level" aria-hidden="true">PhD</span>
+            <span class="degree__years">2021 – 2025</span>
+            <span data-i18n="h31" class="degree__place">Florianópolis, Brazil</span>
+          </div>
+          <div>
+            <h3 data-i18n="h32">Doctor of Philosophy in Computer Science</h3>
+            <p data-i18n="h33" class="degree__inst"><a class="org-link" href="https://ufsc.br/" target="_blank" rel="noopener">Federal University of Santa Catarina (UFSC)</a></p>
+            <div class="degree__thesis">
+              <p data-i18n="h34" class="label">Thesis</p>
+              <p class="title"><a href="https://repositorio.ufsc.br/handle/123456789/272068" target="_blank" rel="noopener">Action and State Representations for Agent-Directed Test Generation Targeting Multicore Designs</a></p>
+            </div>
+            <p data-i18n="h35" class="degree__sup"><b>Supervisor:</b> Prof. Márcio Bastos Castro · <b>Co-supervisor:</b> Prof. Luiz C. V. dos Santos</p>
+            <p data-i18n="h36" class="degree__body">
+              Reinforcement-learning-driven directed test generation for the functional verification of memory
+              consistency and cache coherence (MESI, MOESI) in multicore designs. Proposed a canonical test
+              representation and an execution-witness state representation, evaluated on SPARC and ARMv8 models
+              of up to 32 cores in a gem5-based, coverage-driven framework. Both generators reached coverage
+              faster and found errors earlier than state-of-the-art alternatives.
+            </p>
+            <p data-i18n="h37" class="award"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 15a6 6 0 1 0 0-12 6 6 0 0 0 0 12Zm-3.5-1.2L7 21l5-2.5 5 2.5-1.5-7.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg> Honourable Mention · Brazilian Computing Society (SSCAD-CTD)</p>
+            <ul class="tags"><li data-i18n="h38">Functional verification</li><li data-i18n="h39">Cache coherence</li><li data-i18n="h40">Reinforcement learning</li><li data-i18n="h41">gem5</li></ul>
+            <div class="degree__links">
+              <a data-i18n="h42" class="btn btn--en" href="https://repositorio.ufsc.br/handle/123456789/272068" target="_blank" rel="noopener">Full thesis ↗</a>
+              <a data-i18n="h43" class="btn btn--pt" href="https://www.youtube.com/watch?v=_HXZw7xCkv0" target="_blank" rel="noopener">Defence</a>
+              <a data-i18n="h44" class="btn" href="research/#doctorate">Summary →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="degree" data-href="research/#masters">
+          <div class="degree__side">
+            <span data-i18n="h45" class="degree__level" aria-hidden="true">MSc</span>
+            <span class="degree__years">2019 – 2021</span>
+            <span data-i18n="h46" class="degree__place">Florianópolis, Brazil</span>
+          </div>
+          <div>
+            <h3 data-i18n="h47">Master of Science in Automation and Systems Engineering</h3>
+            <p data-i18n="h48" class="degree__inst"><a class="org-link" href="https://ufsc.br/" target="_blank" rel="noopener">Federal University of Santa Catarina (UFSC)</a></p>
+            <div class="degree__thesis">
+              <p data-i18n="h49" class="label">Dissertation</p>
+              <p class="title"><a href="https://repositorio.ufsc.br/handle/123456789/226974" target="_blank" rel="noopener">Análise de Tempo de Resposta de Tarefas Executando no Sistema Operacional FreeRTOS</a></p>
+              <p data-i18n="h50" class="trans">Worst-case response-time analysis of tasks running on the FreeRTOS real-time operating system</p>
+            </div>
+            <p data-i18n="h51" class="degree__sup"><b>Supervisor:</b> Prof. Rômulo Silva de Oliveira · <b>Co-supervisor:</b> Prof. Andreu Carminati</p>
+            <p data-i18n="h52" class="degree__body">
+              Measured the kernel overheads of FreeRTOS on an ARM Cortex-M4 (tick handling, context switches,
+              interrupts and software timers) and built them into analytical response-time models. The models were
+              validated on a hardware test bench using serial-bus, non-volatile-memory and GPIO measurements.
+            </p>
+            <ul class="tags"><li data-i18n="h53">Real-time systems</li><li data-i18n="h54">FreeRTOS</li><li data-i18n="h55">ARM Cortex-M4</li><li data-i18n="h56">Timing analysis</li><li data-i18n="h57">C</li></ul>
+            <div class="degree__links">
+              <a data-i18n="h58" class="btn btn--pt" href="https://repositorio.ufsc.br/handle/123456789/226974" target="_blank" rel="noopener">Full dissertation ↗</a>
+              <a data-i18n="h59" class="btn btn--pt" href="https://www.youtube.com/watch?v=uOdgDwMerCk" target="_blank" rel="noopener">Defence</a>
+              <a data-i18n="h60" class="btn" href="research/#masters">Summary →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="degree" data-href="research/#undergraduate">
+          <div class="degree__side">
+            <span data-i18n="h61" class="degree__level" aria-hidden="true">BEng</span>
+            <span class="degree__years">2013 – 2017</span>
+            <span data-i18n="h62" class="degree__place">Campo Grande, Brazil</span>
+          </div>
+          <div>
+            <h3 data-i18n="h63">Bachelor of Engineering in Computer Engineering</h3>
+            <p data-i18n="h64" class="degree__inst"><a class="org-link" href="https://www.ucdb.br/" target="_blank" rel="noopener">Dom Bosco Catholic University (UCDB)</a></p>
+            <div class="degree__thesis">
+              <p data-i18n="h65" class="label">Final-year project</p>
+              <p class="title">Desenvolvimento de um Sistema para Monitoramento Veicular Utilizando o Protocolo OBD II e o Computador Embarcado Raspberry Pi</p>
+              <p data-i18n="h66" class="trans">A vehicle monitoring system using the OBD-II protocol and the Raspberry Pi embedded computer</p>
+            </div>
+            <p data-i18n="h67" class="degree__sup"><b>Supervisor:</b> Prof. Edvaldo F. F. Lima · <b>Co-supervisor:</b> Prof. Naji R. N. Ama</p>
+            <p data-i18n="h68" class="degree__body">
+              Low-cost vehicle tracking system that read ECU data over OBD-II (CAN, ISO 15765) and GPS position on a
+              Raspberry Pi 3, sent it over GPRS to a back-end server and displayed it on a web map. Field-tested on a
+              production vehicle and registered as software with the Brazilian patent office (INPI).
+            </p>
+            <ul class="tags"><li data-i18n="h69">Embedded Linux</li><li data-i18n="h70">CAN / OBD-II</li><li data-i18n="h71">GPS / GPRS</li><li data-i18n="h72">Python</li></ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Experience ============ -->
+  <section class="section section--alt" id="experience">
+    <div class="wrap">
+      <header class="section__head">
+        <p data-i18n="h73" class="kicker">Experience</p>
+        <h2 data-i18n="h74">Professional and research experience</h2>
+        <p data-i18n="h75" class="section__intro">Embedded software in industry, processor verification in research.</p>
+      </header>
+
+      <ol class="xp">
+        <li class="job job--current">
+          <div class="job__meta">
+            <time data-i18n="h76">Nov 2025 – present</time>
+            <span data-i18n="h77">São Paulo, Brazil</span>
+          </div>
+          <div class="job__body">
+            <div class="job__card">
+              <h3 data-i18n="h78">Embedded Software Engineer</h3>
+              <p data-i18n="h79" class="job__org"><a class="org-link" href="https://www.deere.com/en-us/" target="_blank" rel="noopener">John Deere (Deere &amp; Company)</a> · Research &amp; Development Centre</p>
+              <p data-i18n="h80">Development and validation of embedded software for heavy-equipment platforms, covering both
+                embedded development and quality assurance. Contributed to production releases of planter and
+                sprayer platforms and supported tractor prototype development.</p>
+              <ul class="tags"><li data-i18n="h81">Embedded software</li><li data-i18n="h82">Validation</li><li data-i18n="h83">Quality assurance</li><li data-i18n="h84">Heavy equipment</li></ul>
+            </div>
+          </div>
+        </li>
+
+        <li class="job">
+          <div class="job__meta">
+            <time data-i18n="h85">Oct 2021 – Dec 2025</time>
+            <span data-i18n="h86">Florianópolis, Brazil</span>
+          </div>
+          <div class="job__body">
+            <div class="job__card">
+              <h3 data-i18n="h87">Doctoral Researcher</h3>
+              <p data-i18n="h88" class="job__org">Embedded Computing Lab (ECL) · <a class="org-link" href="https://ufsc.br/" target="_blank" rel="noopener">Federal University of Santa Catarina</a></p>
+              <p data-i18n="h89">Research on directed test generation for the functional verification of multicore shared-memory
+                systems, in a lab working on high-complexity systems-on-chip from hardware design to embedded applications.</p>
+              <ul class="bullets">
+                <li data-i18n="h90">Designed new test-program and state representations for an RL test generator</li>
+                <li data-i18n="h91">Extended a gem5 verification framework with MCM checkers and coverage analysers</li>
+                <li data-i18n="h92">Published the results as first author in ACM TODAES and at DAC 2025</li>
+                <li data-i18n="h93">Worked with researchers in Computer Science and Electrical Engineering</li>
+              </ul>
+              <ul class="tags"><li data-i18n="h94">Functional verification</li><li data-i18n="h95">Reinforcement learning</li><li data-i18n="h96">gem5</li><li data-i18n="h97">Python</li><li data-i18n="h98">C++</li></ul>
+              <p class="job__teach"><span class="job__teach-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M3 4.5h18M4.5 4.5v10.5h15V4.5M12 15v3.5M8.5 21l3.5-2.5 3.5 2.5M8 9h8M8 12h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="job__teach-body"><span data-i18n="h99" class="lbl">Teaching</span><span data-i18n="h100">Teaching assistant · INE5410 Concurrent Programming · 2022–2024</span></span></p>
+            </div>
+          </div>
+        </li>
+
+        <li class="job">
+          <div class="job__meta">
+            <time data-i18n="h101">Feb 2019 – Sep 2021</time>
+            <span data-i18n="h102">Florianópolis, Brazil</span>
+          </div>
+          <div class="job__body">
+            <div class="job__card">
+              <h3 data-i18n="h103">Master's Researcher</h3>
+              <p data-i18n="h104" class="job__org">Automation and Industrial Informatics Lab (LAI) · <a class="org-link" href="https://ufsc.br/" target="_blank" rel="noopener">Federal University of Santa Catarina</a></p>
+              <p data-i18n="h105">Timing models for the worst-case response time of tasks under the FreeRTOS microkernel on ARM Cortex-M4,
+                quantifying the effect of context switches, tick handling, interrupts and timers, and validating the
+                models against hardware measurements.</p>
+              <ul class="tags"><li data-i18n="h106">Real-time systems</li><li data-i18n="h107">FreeRTOS</li><li data-i18n="h108">ARM Cortex-M4</li><li data-i18n="h109">C</li></ul>
+              <p class="job__teach"><span class="job__teach-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M3 4.5h18M4.5 4.5v10.5h15V4.5M12 15v3.5M8.5 21l3.5-2.5 3.5 2.5M8 9h8M8 12h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="job__teach-body"><span data-i18n="h110" class="lbl">Teaching</span><span data-i18n="h111">Teaching assistant · DAS5306 Real-Time Systems · 2020</span></span></p>
+            </div>
+          </div>
+        </li>
+
+        <li class="job">
+          <div class="job__meta">
+            <time data-i18n="h112">May 2018 – Feb 2019</time>
+            <span data-i18n="h113">Florianópolis, Brazil</span>
+          </div>
+          <div class="job__body">
+            <div class="job__card">
+              <h3 data-i18n="h114">Mobile Developer</h3>
+              <p data-i18n="h115" class="job__org"><a class="org-link" href="https://porter.com.br/portaria-porter/" target="_blank" rel="noopener">Porter</a></p>
+              <p data-i18n="h116">Full-stack developer on mobile applications for residential condominiums, using React Native and Node.js.
+                Contributed to an access-control app with more than 500,000 downloads on the App Store and Google Play.</p>
+              <ul class="tags"><li data-i18n="h117">React Native</li><li data-i18n="h118">Node.js</li><li data-i18n="h119">JavaScript</li></ul>
+            </div>
+          </div>
+        </li>
+
+        <li class="job">
+          <div class="job__meta">
+            <time data-i18n="h120">Jan 2017 – Apr 2018</time>
+            <span data-i18n="h121">Campo Grande, Brazil</span>
+          </div>
+          <div class="job__body">
+            <div class="job__card">
+              <h3 data-i18n="h122">Computer Engineer</h3>
+              <p data-i18n="h123" class="job__org"><a class="org-link" href="https://personalbov.com/" target="_blank" rel="noopener">ENG Soluções Tecnológicas</a></p>
+            </div>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ Research ============ -->
+  <section class="section" id="research">
+    <div class="wrap">
+      <header class="section__head section__head--row">
+        <div style="display:grid;gap:10px">
+          <p data-i18n="h124" class="kicker">Research</p>
+          <h2 data-i18n="h125">Research areas</h2>
+        </div>
+        <a data-i18n="h126" class="more-link" href="research/">Full research overview <span aria-hidden="true">→</span></a>
+      </header>
+      <div class="cards cards--2">
+        <a class="card" href="research/#doctorate">
+          <p data-i18n="h127" class="card__label">Doctorate · Design automation</p>
+          <h3 data-i18n="h128">RL-directed test generation for multicores</h3>
+          <p data-i18n="h129">Shared-memory bugs only appear when several cores race on the same data in a particular order.
+            The thesis treats test generation as a decision problem: an RL agent proposes the next test,
+            a gem5 multicore model runs it, and coverage feedback guides the next choice.</p>
+          <span data-i18n="h130" class="card__foot">Read more →</span>
+        </a>
+        <a class="card" href="research/#masters">
+          <p data-i18n="h131" class="card__label">Master's · Real-time systems</p>
+          <h3 data-i18n="h132">Kernel-aware response-time analysis</h3>
+          <p data-i18n="h133">Classical response-time analysis treats the operating system as free. This work measured
+            what the FreeRTOS kernel actually costs on a Cortex-M4 and folded it into the analysis, giving
+            bounds that are safe without being needlessly pessimistic.</p>
+          <span data-i18n="h134" class="card__foot">Read more →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Selected publications ============ -->
+  <section class="section section--alt section--tight" id="publications">
+    <div class="wrap">
+      <header class="section__head section__head--row">
+        <div style="display:grid;gap:10px">
+          <p data-i18n="h135" class="kicker">Publications</p>
+          <h2 data-i18n="h136">Selected publications</h2>
+          <p data-i18n="h137" class="section__intro">First author on all journal and conference papers.</p>
+        </div>
+        <a data-i18n="h138" class="more-link" href="publications/">All publications <span aria-hidden="true">→</span></a>
+      </header>
+      <ul class="pubs">
+        <li class="pub">
+          <span class="pub__year">2025</span>
+          <div>
+            <span data-i18n="h139" class="pub__type">Journal</span>
+            <h3><a href="https://doi.org/10.1145/3762184" target="_blank" rel="noopener">A Canonical Test Representation for Verification of Shared-Memory Behavior in Multiprocessor Systems</a></h3>
+            <p class="pub__authors"><b>Bruno D. Miranda</b>, Márcio Castro, Luiz C. V. dos Santos</p>
+            <p class="pub__venue"><i>ACM Transactions on Design Automation of Electronic Systems</i> (TODAES), vol. 30, no. 5, article 85</p>
+          </div>
+          <span class="pub__links"><a data-i18n="h140" href="https://doi.org/10.1145/3762184" target="_blank" rel="noopener">DOI</a><a data-i18n="h141" href="publications/bib/miranda2025todaes.bib" download>BibTeX</a></span>
+        </li>
+        <li class="pub">
+          <span class="pub__year">2025</span>
+          <div>
+            <span data-i18n="h142" class="pub__type">Conference</span>
+            <h3><a href="https://doi.org/10.1109/DAC63849.2025.11133132" target="_blank" rel="noopener">Multicore Environment State Representation for Agent-Directed Test Generation</a></h3>
+            <p class="pub__authors"><b>Bruno D. Miranda</b>, Luiz M. V. Pereira, Márcio Castro, Luiz C. V. dos Santos</p>
+            <p class="pub__venue"><i>62nd ACM/IEEE Design Automation Conference</i> (DAC), San Francisco, USA</p>
+          </div>
+          <span class="pub__links"><a data-i18n="h143" href="https://doi.org/10.1109/DAC63849.2025.11133132" target="_blank" rel="noopener">DOI</a><a data-i18n="h144" href="publications/bib/miranda2025dac.bib" download>BibTeX</a></span>
+        </li>
+        <li class="pub">
+          <span class="pub__year">2021</span>
+          <div>
+            <span data-i18n="h145" class="pub__type">Workshop</span>
+            <h3><a href="https://doi.org/10.5753/wperformance.2021.15728" target="_blank" rel="noopener">Analysis of FreeRTOS Overheads on Periodic Tasks</a></h3>
+            <p class="pub__authors"><b>Bruno D. Miranda</b>, Rômulo S. de Oliveira, Andreu Carminati</p>
+            <p class="pub__venue"><i>Workshop on Performance of Computer and Communication Systems</i> (WPerformance)</p>
+          </div>
+          <span class="pub__links"><a data-i18n="h146" href="https://doi.org/10.5753/wperformance.2021.15728" target="_blank" rel="noopener">DOI</a><a data-i18n="h147" href="publications/bib/miranda2021wperformance.bib" download>BibTeX</a></span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ Skills ============ -->
+  <section class="section" id="skills">
+    <div class="wrap">
+      <header class="section__head">
+        <p data-i18n="h148" class="kicker">Skills</p>
+        <h2 data-i18n="h149">Technical skills</h2>
+      </header>
+      <dl class="skills">
+        <div><dt data-i18n="h150">Functional verification</dt><dd data-i18n="h151">Directed and constrained-random test generation, coverage-driven verification, memory consistency models, cache coherence (MESI, MOESI)</dd></div>
+        <div><dt data-i18n="h152">Architecture and simulation</dt><dd data-i18n="h153">Multicore shared-memory systems, gem5, SPARC and ARMv8 models, networks-on-chip</dd></div>
+        <div><dt data-i18n="h154">Machine learning</dt><dd data-i18n="h155">Reinforcement learning (DQN) applied to test generation</dd></div>
+        <div><dt data-i18n="h156">Embedded and real-time</dt><dd data-i18n="h157">FreeRTOS, ARM Cortex-M, response-time and WCET analysis, CAN / OBD-II, embedded Linux</dd></div>
+        <div><dt data-i18n="h158">Programming and tools</dt><dd data-i18n="h159">C, C++, Python, Git, R, MySQL, React Native, Node.js</dd></div>
+        <div><dt data-i18n="h160">Languages</dt><dd data-i18n="h161">Portuguese (native), English (fluent), Spanish (reading and writing)</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ============ Contact ============ -->
+  <section class="section section--alt section--tight" id="contact">
+    <div class="wrap">
+      <header class="section__head">
+        <p data-i18n="h162" class="kicker">Contact</p>
+        <h2 data-i18n="h163">Get in touch</h2>
+        <p data-i18n="h164" class="section__intro">Professional enquiries are welcome through LinkedIn.</p>
+      </header>
+      <div class="contact">
+        <a class="contact-card" href="https://www.linkedin.com/in/bdouram" target="_blank" rel="noopener">
+          <span class="contact-card__icon"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3v-11Zm6.5 0h3.83v1.5h.05c.53-.95 1.84-1.95 3.79-1.95 4.05 0 4.8 2.5 4.8 5.75v5.7h-4v-5.05c0-1.2-.02-2.75-1.75-2.75-1.75 0-2.02 1.3-2.02 2.65v5.15h-4v-11Z"/></svg></span>
+          <span><span data-i18n="h165" class="contact-card__label">LinkedIn</span><span class="contact-card__value">linkedin.com/in/bdouram</span></span>
+          <span class="contact-card__arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="contact-card" href="https://orcid.org/0000-0002-2264-1357" target="_blank" rel="noopener">
+          <span data-i18n="h166" class="contact-card__icon" aria-hidden="true">iD</span>
+          <span><span data-i18n="h167" class="contact-card__label">ORCID</span><span class="contact-card__value">0000-0002-2264-1357</span></span>
+          <span class="contact-card__arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="contact-card" href="http://lattes.cnpq.br/8349617295916200" target="_blank" rel="noopener">
+          <span data-i18n="h168" class="contact-card__icon" aria-hidden="true">CV</span>
+          <span><span data-i18n="h169" class="contact-card__label">Lattes CV <span class="lang" title="In Portuguese">PT</span></span><span class="contact-card__value">Full academic record</span></span>
+          <span class="contact-card__arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <span data-i18n="h170">© <span class="year">2026</span> Bruno Dourado Miranda</span>
+    <span class="footer__links">
+      <a data-i18n="h171" href="https://www.linkedin.com/in/bdouram" target="_blank" rel="noopener">LinkedIn</a>
+      <a data-i18n="h172" href="https://orcid.org/0000-0002-2264-1357" target="_blank" rel="noopener">ORCID</a>
+      <a data-i18n="h173" href="http://lattes.cnpq.br/8349617295916200" target="_blank" rel="noopener">Lattes</a>
+    </span>
+  </div>
+</footer>
+
+<script src="assets/main.js" defer></script>
+</body>
+</html>

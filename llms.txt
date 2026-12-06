@@ -1,0 +1,41 @@
+# Bruno Dourado Miranda, PhD
+
+> Computer engineer with a PhD in Computer Science and an MSc in Automation and Systems Engineering from the Federal University of Santa Catarina (UFSC, Brazil). Doctoral research on pre-silicon functional verification of shared-memory multicore processors using reinforcement-learning-directed test generation, published as first author in ACM TODAES and at the Design Automation Conference (DAC 2025). Currently an embedded software engineer at John Deere's R&D centre in Brazil.
+
+Also published as: Bruno D. Miranda, B. D. Miranda.
+Areas: functional verification, pre-silicon verification, Electronic Design Automation (EDA), directed and constrained-random test generation, coverage-driven verification, reinforcement learning, memory consistency models, cache coherence (MESI, MOESI), multicore architecture, gem5, real-time systems, WCET and response-time analysis, FreeRTOS, ARM Cortex-M, embedded software.
+Languages: Portuguese (native), English (fluent), Spanish (reading and writing).
+
+## Pages
+
+- [Home](https://bdouram.github.io/): profile, education, experience, skills and contact
+- [Research](https://bdouram.github.io/research/): doctoral, master's and undergraduate research in detail
+- [Publications](https://bdouram.github.io/publications/): full publication list with DOIs and BibTeX
+
+## Education
+
+- PhD in Computer Science, Federal University of Santa Catarina (UFSC), 2021–2025. Thesis: "Action and State Representations for Agent-Directed Test Generation Targeting Multicore Designs". Supervisor: Prof. Márcio Bastos Castro; co-supervisor: Prof. Luiz C. V. dos Santos. Honourable Mention, Brazilian Computing Society (SBC) thesis contest SSCAD-CTD. https://repositorio.ufsc.br/handle/123456789/272068
+- MSc in Automation and Systems Engineering, UFSC, 2019–2021. Dissertation on worst-case response-time analysis of tasks under FreeRTOS on ARM Cortex-M4. Supervisor: Prof. Rômulo Silva de Oliveira; co-supervisor: Prof. Andreu Carminati. https://repositorio.ufsc.br/handle/123456789/226974
+- BEng in Computer Engineering, Dom Bosco Catholic University (UCDB), 2013–2017. Final-year project: vehicle monitoring system using OBD-II and a Raspberry Pi (registered as software with INPI, BR 51 2018 000455 5).
+
+## Experience
+
+- Embedded Software Engineer, John Deere (Deere & Company), Research & Development Centre, São Paulo, Brazil, Nov 2025 – present. Development and validation of embedded software for heavy-equipment platforms (planters, sprayers, tractor prototypes).
+- Doctoral Researcher, Embedded Computing Lab (ECL), UFSC, Oct 2021 – Dec 2025. RL-directed test generation for functional verification of multicore shared-memory systems; gem5-based verification framework with memory-consistency checkers and coverage analysers (SPARC and ARMv8, MESI and MOESI). Teaching assistant, INE5410 Concurrent Programming (2022–2024).
+- Master's Researcher, Automation and Industrial Informatics Lab (LAI), UFSC, Feb 2019 – Sep 2021. Timing models for FreeRTOS on ARM Cortex-M4. Teaching assistant, DAS5306 Real-Time Systems (2020).
+- Mobile Developer, Porter, Florianópolis, May 2018 – Feb 2019. React Native and Node.js.
+- Computer Engineer, ENG Soluções Tecnológicas, Campo Grande, Jan 2017 – Apr 2018.
+
+## Publications (first author on all journal and conference papers)
+
+- B. D. Miranda, M. Castro, L. C. V. dos Santos. "A Canonical Test Representation for Verification of Shared-Memory Behavior in Multiprocessor Systems". ACM Transactions on Design Automation of Electronic Systems (TODAES), vol. 30, no. 5, article 85, 2025. https://doi.org/10.1145/3762184
+- B. D. Miranda, L. M. V. Pereira, M. Castro, L. C. V. dos Santos. "Multicore Environment State Representation for Agent-Directed Test Generation". 62nd ACM/IEEE Design Automation Conference (DAC), San Francisco, 2025, pp. 1–7. https://doi.org/10.1109/DAC63849.2025.11133132
+- B. D. Miranda, M. B. Castro, R. S. de Oliveira. "Estudo e Aplicação de MBPTA para Obtenção de pWCET em Sistemas de Tempo Real com Processadores Manycore que Utilizam Networks-on-Chip". ERAD-RS 2022, pp. 79–80. https://doi.org/10.5753/eradrs.2022.19171
+- B. D. Miranda, R. S. de Oliveira, A. Carminati. "Analysis of FreeRTOS Overheads on Periodic Tasks". WPerformance 2021, pp. 119–130. https://doi.org/10.5753/wperformance.2021.15728
+- B. D. Miranda, M. B. Gomes, N. R. N. Ama, E. F. F. Lima. "Desenvolvimento de um Sistema Embarcado de Monitoramento e Rastreamento Veicular em Tempo Real". IV Congresso Internacional de Ensino, Pesquisa e Extensão da UCDB, 2017.
+
+## Profiles
+
+- LinkedIn: https://www.linkedin.com/in/bdouram
+- ORCID: https://orcid.org/0000-0002-2264-1357
+- Lattes CV (Portuguese): http://lattes.cnpq.br/8349617295916200

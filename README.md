@@ -1,6 +1,6 @@
 # Bruno D. Miranda, PhD
 
-Personal website: **https://bdouram.github.io**
+Personal website: **https://brunodmiranda.com**
 
 Computer engineer with a PhD in Computer Science and an MSc in Automation and Systems Engineering from the
 Federal University of Santa Catarina (UFSC). Doctoral research on pre-silicon functional verification of multicore

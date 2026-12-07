@@ -8,9 +8,9 @@ Languages: Portuguese (native), English (fluent), Spanish (reading and writing).
 
 ## Pages
 
-- [Home](https://bdouram.github.io/): profile, education, experience, skills and contact
-- [Research](https://bdouram.github.io/research/): doctoral, master's and undergraduate research in detail
-- [Publications](https://bdouram.github.io/publications/): full publication list with DOIs and BibTeX
+- [Home](https://brunodmiranda.com/): profile, education, experience, skills and contact
+- [Research](https://brunodmiranda.com/research/): doctoral, master's and undergraduate research in detail
+- [Publications](https://brunodmiranda.com/publications/): full publication list with DOIs and BibTeX
 
 ## Education
 

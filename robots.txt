@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bdouram.github.io/sitemap.xml
+Sitemap: https://brunodmiranda.com/sitemap.xml

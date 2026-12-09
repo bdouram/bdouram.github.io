@@ -278,5 +278,14 @@ window.I18N=window.I18N||{};window.I18N.it={
 "rs49": "<strong>Panoramica del sistema.</strong> Il Raspberry Pi legge i dati del motore dalla centralina tramite l'adattatore ELM327 e la posizione dal modulo SIM908, e li invia via GPRS al server, dove vengono memorizzati e mostrati su una mappa web.",
 "rsa-obd": "Sistema di monitoraggio dei veicoli. Nel veicolo, la centralina viene letta dalla porta OBD-II con un adattatore ELM327 collegato via Bluetooth a un Raspberry Pi 3, che ottiene anche la posizione GPS da un modulo SIM908. Il Raspberry Pi invia i dati via GPRS e TCP a un server Python con MongoDB, e un'interfaccia web li mostra su Google Maps.",
 "rsa-loop": "Ciclo di verifica. L'agente RL sceglie un programma di test scritto in una rappresentazione canonica. Il test gira su un modello multicore in gem5. La traccia di esecuzione alimenta un codificatore di stato, analizzatori di copertura e un checker di consistenza della memoria. La firma di stato e la ricompensa basata sulla copertura tornano all'agente.",
-"rsa-gantt": "Linea temporale di due task FreeRTOS. Il task τ2 viene rilasciato, subisce la prelazione del task a priorità più alta τ1 a un tick ed è interrotto dai gestori del tick; ogni cambio aggiunge il costo del cambio di contesto. Il suo tempo di risposta comprende tutto questo."
+"rsa-gantt": "Linea temporale di due task FreeRTOS. Il task τ2 viene rilasciato, subisce la prelazione del task a priorità più alta τ1 a un tick ed è interrotto dai gestori del tick; ogni cambio aggiunge il costo del cambio di contesto. Il suo tempo di risposta comprende tutto questo.",
+"hyt1": "Corso video",
+"hyt2": "FreeRTOS · 18 lezioni su YouTube · oltre 10.000 visualizzazioni",
+"hyt3": "YouTube",
+"hyt4": "YouTube",
+"hyt5": "Video",
+"ryt1": "Corso su FreeRTOS",
+"pyt1": "Video",
+"ryt9": "YouTube",
+"pyt9": "YouTube"
 };

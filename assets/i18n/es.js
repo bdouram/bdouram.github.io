@@ -280,5 +280,14 @@ window.I18N=window.I18N||{};window.I18N.es={
 "rs49": "<strong>Visión general del sistema.</strong> La Raspberry Pi lee los datos del motor en la ECU mediante el adaptador ELM327 y la posición mediante el módulo SIM908, y los envía por GPRS al servidor, donde se almacenan y se muestran en un mapa web.",
 "rsa-obd": "Sistema de monitorización vehicular. En el vehículo, la ECU se lee por el puerto OBD-II con un adaptador ELM327 conectado por Bluetooth a una Raspberry Pi 3, que también obtiene la posición GPS de un módulo SIM908. La Raspberry Pi envía los datos por GPRS y TCP a un servidor en Python con MongoDB, y una interfaz web los muestra en Google Maps.",
 "rsa-loop": "Ciclo de verificación. El agente de RL elige un programa de prueba escrito en una representación canónica. La prueba se ejecuta en un modelo multinúcleo en gem5. La traza de ejecución alimenta un codificador de estado, analizadores de cobertura y un verificador de consistencia de memoria. La firma de estado y la recompensa basada en cobertura vuelven al agente.",
-"rsa-gantt": "Línea de tiempo de dos tareas de FreeRTOS. La tarea τ2 se libera, es expropiada por la tarea de mayor prioridad τ1 en un tick e interrumpida por los manejadores de tick; cada cambio añade coste de cambio de contexto. Su tiempo de respuesta abarca todo esto."
+"rsa-gantt": "Línea de tiempo de dos tareas de FreeRTOS. La tarea τ2 se libera, es expropiada por la tarea de mayor prioridad τ1 en un tick e interrumpida por los manejadores de tick; cada cambio añade coste de cambio de contexto. Su tiempo de respuesta abarca todo esto.",
+"hyt1": "Curso en vídeo",
+"hyt2": "FreeRTOS · 18 lecciones en YouTube · más de 10 000 visualizaciones",
+"hyt3": "YouTube",
+"hyt4": "YouTube",
+"hyt5": "Vídeo",
+"ryt1": "Curso de FreeRTOS",
+"pyt1": "Vídeo",
+"ryt9": "YouTube",
+"pyt9": "YouTube"
 };

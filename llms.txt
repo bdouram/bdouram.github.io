@@ -22,7 +22,7 @@ Languages: Portuguese (native), English (fluent), Spanish (reading and writing).
 
 - Embedded Software Engineer, John Deere (Deere & Company), Research & Development Centre, São Paulo, Brazil, Nov 2025 – present. Development and validation of embedded software for heavy-equipment platforms (planters, sprayers, tractor prototypes).
 - Doctoral Researcher, Embedded Computing Lab (ECL), UFSC, Oct 2021 – Dec 2025. RL-directed test generation for functional verification of multicore shared-memory systems; gem5-based verification framework with memory-consistency checkers and coverage analysers (SPARC and ARMv8, MESI and MOESI). Teaching assistant, INE5410 Concurrent Programming (2022–2024).
-- Master's Researcher, Automation and Industrial Informatics Lab (LAI), UFSC, Feb 2019 – Sep 2021. Timing models for FreeRTOS on ARM Cortex-M4. Teaching assistant, DAS5306 Real-Time Systems (2020).
+- Master's Researcher, Automation and Industrial Informatics Lab (LAI), UFSC, Feb 2019 – Sep 2021. Timing models for FreeRTOS on ARM Cortex-M4. Teaching assistant, DAS5306 Real-Time Systems (2020). Author of a FreeRTOS video course in Portuguese (18 lessons on YouTube, over 10,000 views): https://www.youtube.com/playlist?list=PLCsTEk2zbKlrjbQEZ8_4XgZa3EOOlRtok
 - Mobile Developer, Porter, Florianópolis, May 2018 – Feb 2019. React Native and Node.js.
 - Computer Engineer, ENG Soluções Tecnológicas, Campo Grande, Jan 2017 – Apr 2018.
 
@@ -39,3 +39,4 @@ Languages: Portuguese (native), English (fluent), Spanish (reading and writing).
 - LinkedIn: https://www.linkedin.com/in/bdouram
 - ORCID: https://orcid.org/0000-0002-2264-1357
 - Lattes CV (Portuguese): http://lattes.cnpq.br/8349617295916200
+- YouTube: https://www.youtube.com/@bdouram

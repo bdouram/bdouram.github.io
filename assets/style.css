@@ -450,7 +450,22 @@ a.card:hover { border-color: var(--accent); box-shadow: var(--shadow); transform
 .two-col { display: grid; gap: 1em 48px; }
 .two-col p + p { margin-top: 0; }
 @media (min-width: 900px) { .two-col { grid-template-columns: 1fr 1fr; } }
-.res-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+.res-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 36px; }
+.res-links .btn {
+  gap: 12px; min-width: 250px; padding: 10px 18px 10px 10px; border-radius: 14px;
+  font-size: 15px; font-weight: 600; color: var(--ink);
+  background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow);
+  transition: border-color .2s, transform .2s, box-shadow .2s, color .2s;
+}
+.res-links .btn svg {
+  width: 38px; height: 38px; padding: 10px; flex: none; border-radius: 10px;
+  background: var(--accent-soft); color: var(--accent); transition: background .2s, color .2s;
+}
+.res-links .btn::after { margin-left: auto; }
+.res-links .btn:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-2px);
+  box-shadow: 0 2px 4px rgb(15 27 45 / .05), 0 14px 30px -16px rgb(15 27 45 / .3); }
+.res-links .btn:hover svg { background: var(--accent); color: var(--accent-ink); }
+@media (max-width: 560px) { .res-links .btn { min-width: 0; width: 100%; } }
 .diagram {
   margin: 40px 0; padding: 28px; background: var(--surface);
   border: 1px solid var(--line); border-radius: var(--radius);
@@ -494,7 +509,8 @@ a.card:hover { border-color: var(--accent); box-shadow: var(--shadow); transform
 .flow .f-mem { fill: var(--bg-alt); stroke: var(--line-2); stroke-width: 1.2; }
 .flow .f-badge { fill: var(--accent); }
 .flow .f-badge-t { font: 600 12px var(--sans); fill: var(--accent-ink); }
-.legend { display: inline-flex; align-items: center; gap: 8px; margin-right: 24px; font-size: 14px; color: var(--ink-2); }
+.legend { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; color: var(--ink-2); }
+#loop-cap { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 32px; }
 .legend__badge { display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: var(--accent); color: var(--accent-ink); font-size: 12px; font-weight: 600; }
 
 /* ---------- Footer ---------- */
@@ -584,3 +600,12 @@ a.card:hover { border-color: var(--accent); box-shadow: var(--shadow); transform
 .flow .f-group { fill: none; stroke: var(--line-2); stroke-width: 1.4; stroke-dasharray: 6 5; }
 .flow .f-grouplabel { font: 500 11px var(--mono); letter-spacing: .08em; text-transform: uppercase; fill: var(--ink-3); }
 .flow .f-divider { stroke: var(--accent-ink); stroke-opacity: .25; stroke-width: 1; }
+
+/* ---------- Video course & YouTube ---------- */
+a.job__teach--link { text-decoration: none; color: inherit; transition: border-color .2s, box-shadow .2s, transform .2s; }
+a.job__teach--link:hover { border-color: var(--accent); box-shadow: var(--shadow); transform: translateY(-1px); }
+a.job__teach--link::after { margin-left: auto; }
+.job__teach + .job__teach { margin-top: 10px; }
+.job__teach-icon--yt, .contact-card__icon--yt { color: #e62117; }
+@media (min-width: 640px) { .contact { grid-template-columns: 1fr 1fr; } }
+.contact-card__label, .contact-card__value { white-space: nowrap; }

@@ -14,7 +14,7 @@ Languages: Portuguese (native), English (fluent), Spanish (reading and writing).
 
 ## Education
 
-- PhD in Computer Science, Federal University of Santa Catarina (UFSC), 2021–2025. Thesis: "Action and State Representations for Agent-Directed Test Generation Targeting Multicore Designs". Supervisor: Prof. Márcio Bastos Castro; co-supervisor: Prof. Luiz C. V. dos Santos. Honourable Mention, Brazilian Computing Society (SBC) thesis contest SSCAD-CTD. https://repositorio.ufsc.br/handle/123456789/272068
+- PhD in Computer Science, Federal University of Santa Catarina (UFSC), 2021–2025. Thesis: "Action and State Representations for Agent-Directed Test Generation Targeting Multicore Designs". Supervisor: Prof. Márcio Bastos Castro; co-supervisor: Prof. Luiz C. V. dos Santos. Honourable Mention at the Brazilian Computing Society (SBC) Thesis and Dissertation Contest (CTD 2026), held at SSCAD 2026 in Natal, November 2026; one of four finalists (news: https://ppgcc.ufsc.br/2026/11/10/ex-aluno-do-ppgccufsc-recebe-mencao-honrosa-por-tese-de-doutorado-no-ctd-2026/). https://repositorio.ufsc.br/handle/123456789/272068
 - MSc in Automation and Systems Engineering, UFSC, 2019–2021. Dissertation on worst-case response-time analysis of tasks under FreeRTOS on ARM Cortex-M4. Supervisor: Prof. Rômulo Silva de Oliveira; co-supervisor: Prof. Andreu Carminati. https://repositorio.ufsc.br/handle/123456789/226974
 - BEng in Computer Engineering, Dom Bosco Catholic University (UCDB), 2013–2017. Final-year project: vehicle monitoring system using OBD-II and a Raspberry Pi (registered as software with INPI, BR 51 2018 000455 5).
 

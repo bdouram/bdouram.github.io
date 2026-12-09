@@ -457,7 +457,11 @@ a.card:hover { border-color: var(--accent); box-shadow: var(--shadow); transform
 }
 .diagram__scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
 .diagram svg { width: 100%; height: auto; min-width: 640px; }
-.diagram figcaption { margin-top: 18px; font-size: 14px; color: var(--ink-3); max-width: 80ch; }
+.diagram figcaption {
+  margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--line);
+  font-size: 14.5px; line-height: 1.6; color: var(--ink-2); text-wrap: pretty;
+}
+.diagram figcaption strong { color: var(--ink); font-weight: 600; }
 .d-arrowhead { fill: var(--ink-3); }
 .g-grid { stroke: var(--line-2); stroke-width: 1; stroke-dasharray: 3 4; }
 .g-axis { stroke: var(--ink-3); stroke-width: 1.2; }

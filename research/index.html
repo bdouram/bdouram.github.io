@@ -493,6 +493,65 @@
           production vehicle and registered as software with INPI.
         </p>
       </div>
+      <figure class="diagram" aria-labelledby="obd-cap">
+        <div class="diagram__scroll"><svg data-i18n-aria="rsa-obd" class="flow" viewBox="0 0 1090 330" role="img" aria-label="Vehicle monitoring system. In the vehicle, the ECU is read over the OBD-II port by an ELM327 adapter connected by Bluetooth to a Raspberry Pi 3, which also gets GPS position from a SIM908 module. The Raspberry Pi sends the data over GPRS and TCP to a Python server with MongoDB, and a web front-end shows it on Google Maps.">
+          <defs>
+            <marker id="ah3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 1 9 5 0 9z" class="f-head"/></marker>
+            <marker id="ah3a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 1 9 5 0 9z" class="f-head f-head--accent"/></marker>
+          </defs>
+
+          <!-- vehicle boundary -->
+          <rect x="14" y="14" width="812" height="300" rx="14" class="f-group"/>
+          <text data-i18n="rs33" x="34" y="40" class="f-grouplabel" text-anchor="start">In the vehicle</text>
+
+          <!-- connectors -->
+          <path d="M204 115 H296" class="f-line" marker-end="url(#ah3)"/>
+          <text data-i18n="rs36" x="250" y="104" class="f-lab" text-anchor="middle">OBD-II port</text>
+          <path d="M490 115 H592" class="f-line" marker-start="url(#ah3)" marker-end="url(#ah3)"/>
+          <text data-i18n="rs38" x="541" y="104" class="f-lab" text-anchor="middle">Bluetooth serial</text>
+          <path d="M490 245 H550 Q560 245 560 235 V185 Q560 175 570 175 H592" class="f-line" marker-start="url(#ah3)" marker-end="url(#ah3)"/>
+          <text data-i18n="rs44" x="532" y="266" class="f-lab" text-anchor="middle">AT commands</text>
+          <path d="M806 115 H896" class="f-line f-line--accent" marker-end="url(#ah3a)"/>
+          <text x="853" y="104" class="f-lab" text-anchor="middle">GPRS · TCP</text>
+          <path d="M985 170 V214" class="f-line f-line--accent" marker-end="url(#ah3a)"/>
+
+          <!-- ECU -->
+          <rect x="34" y="70" width="170" height="90" rx="10" class="f-box"/>
+          <text data-i18n="rs34" x="119" y="107" class="f-title" text-anchor="middle">Vehicle ECU</text>
+          <text data-i18n="rs35" x="119" y="130" class="f-sub" text-anchor="middle">speed · RPM · temp · fuel</text>
+
+          <!-- ELM327 -->
+          <rect x="300" y="70" width="186" height="90" rx="10" class="f-box"/>
+          <text data-i18n="rs37" x="393" y="107" class="f-title" text-anchor="middle">ELM327 adapter</text>
+          <text x="393" y="130" class="f-sub" text-anchor="middle">OBD-II · CAN (ISO 15765)</text>
+
+          <!-- SIM908 -->
+          <rect x="300" y="200" width="186" height="90" rx="10" class="f-box"/>
+          <text data-i18n="rs42" x="393" y="237" class="f-title" text-anchor="middle">SIM908 module</text>
+          <text data-i18n="rs43" x="393" y="260" class="f-sub" text-anchor="middle">GPS position · GPRS link</text>
+
+          <!-- Raspberry Pi -->
+          <rect x="596" y="62" width="210" height="166" rx="10" class="f-box f-box--ink"/>
+          <text x="701" y="100" class="f-title f-title--inv" text-anchor="middle">Raspberry Pi 3</text>
+          <text data-i18n="rs39" x="701" y="124" class="f-sub f-sub--inv" text-anchor="middle">serial state-machine parser</text>
+          <path d="M620 146 H782" class="f-divider"/>
+          <text data-i18n="rs40" x="701" y="172" class="f-sub f-sub--inv" text-anchor="middle">fault handling: disconnection,</text>
+          <text data-i18n="rs41" x="701" y="192" class="f-sub f-sub--inv" text-anchor="middle">key-off, unsupported PIDs</text>
+
+          <!-- Server -->
+          <rect x="900" y="62" width="170" height="108" rx="10" class="f-box f-box--accent"/>
+          <text data-i18n="rs45" x="985" y="98" class="f-title" text-anchor="middle">Back-end server</text>
+          <text data-i18n="rs46" x="985" y="121" class="f-sub" text-anchor="middle">Python TCP socket</text>
+          <text x="985" y="146" class="f-note" text-anchor="middle">MongoDB</text>
+
+          <!-- Web -->
+          <rect x="900" y="218" width="170" height="96" rx="10" class="f-box f-box--accent"/>
+          <text data-i18n="rs47" x="985" y="252" class="f-title" text-anchor="middle">Web front-end</text>
+          <text x="985" y="275" class="f-sub" text-anchor="middle">PHP · Bootstrap</text>
+          <text data-i18n="rs48" x="985" y="297" class="f-note" text-anchor="middle">Google Maps view</text>
+        </svg></div>
+        <figcaption data-i18n="rs49" id="obd-cap"><strong>System overview.</strong> The Raspberry Pi reads engine data from the ECU through the ELM327 adapter and its position from the SIM908 module, then sends both over GPRS to the server, where they are stored and shown on a web map.</figcaption>
+      </figure>
       <ul class="tags"><li data-i18n="r51">Raspberry Pi</li><li data-i18n="r52">CAN / OBD-II</li><li data-i18n="r53">GPS / GPRS</li><li data-i18n="r54">Python</li><li data-i18n="r55">MongoDB</li></ul>
     </div>
   </section>

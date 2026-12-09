@@ -581,3 +581,6 @@ a.card:hover { border-color: var(--accent); box-shadow: var(--shadow); transform
 .org-link { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px;
   text-decoration-color: color-mix(in srgb, currentColor 35%, transparent); transition: color .15s, text-decoration-color .15s; }
 .org-link:hover { color: var(--accent-2); text-decoration-color: currentColor; }
+.flow .f-group { fill: none; stroke: var(--line-2); stroke-width: 1.4; stroke-dasharray: 6 5; }
+.flow .f-grouplabel { font: 500 11px var(--mono); letter-spacing: .08em; text-transform: uppercase; fill: var(--ink-3); }
+.flow .f-divider { stroke: var(--accent-ink); stroke-opacity: .25; stroke-width: 1; }

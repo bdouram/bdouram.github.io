@@ -577,6 +577,3 @@ a.card:hover { border-color: var(--accent); box-shadow: var(--shadow); transform
 .org-link { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px;
   text-decoration-color: color-mix(in srgb, currentColor 35%, transparent); transition: color .15s, text-decoration-color .15s; }
 .org-link:hover { color: var(--accent-2); text-decoration-color: currentColor; }
-/* skills-odd-fix: no empty cell when the item count does not fill the last row */
-@media (min-width: 760px) and (max-width: 1039px) { .skills > div:last-child:nth-child(odd) { grid-column: span 2; } }
-@media (min-width: 1040px) { .skills > div:last-child:nth-child(3n+2) { grid-column: span 2; } .skills > div:last-child:nth-child(3n+1) { grid-column: span 3; } }

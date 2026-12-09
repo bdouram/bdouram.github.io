@@ -673,3 +673,9 @@ html.i18n-pending body { visibility: hidden; }
 .yt-cta__text p { margin-top: 4px; color: var(--ink-2); font-size: 15px; }
 .yt-cta__btn { background: #e62117; border-color: #e62117; color: #fff; font-weight: 600; }
 .yt-cta__btn:hover { background: #c81a12; border-color: #c81a12; color: #fff; }
+
+/* ---------- Brand icons ---------- */
+.contact-card__icon--brand { background: var(--surface); box-shadow: inset 0 0 0 1px var(--line); }
+.ci-li { color: #0a66c2; } .ci-or { color: #a6ce39; } .ci-gs { color: #4285f4; } .ci-gh { color: var(--ink); }
+.footer__links a { display: inline-flex; align-items: center; gap: 6px; }
+.footer__links svg { flex: none; opacity: .85; }

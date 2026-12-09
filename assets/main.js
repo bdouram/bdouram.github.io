@@ -38,6 +38,12 @@
   const flags = [...document.querySelectorAll('.flag[data-lang]')];
   const load = lang => new Promise((res, rej) => {
     if (lang === 'en' || (window.I18N && window.I18N[lang])) return res();
+    const pre = document.getElementById('i18n-preload');
+    if (pre && pre.src.indexOf('/' + lang + '.js') !== -1) {
+      pre.addEventListener('load', () => res(), { once: true });
+      pre.addEventListener('error', () => rej(), { once: true });
+      return;
+    }
     const s = document.createElement('script');
     s.src = base + 'i18n/' + lang + '.js';
     s.onload = res; s.onerror = rej;
@@ -58,6 +64,7 @@
     document.querySelectorAll('.year').forEach(el => { el.textContent = new Date().getFullYear(); });
     root.lang = HTML_LANG[lang] || 'en-GB';
     flags.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
+    root.classList.remove('i18n-pending');
   };
   const setLang = lang => {
     if (!HTML_LANG[lang]) lang = 'en';

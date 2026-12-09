@@ -515,7 +515,7 @@ a.card:hover { border-color: var(--accent); box-shadow: var(--shadow); transform
 /* ---------- Footer ---------- */
 .footer { border-top: 1px solid var(--line); padding: 28px 0; font-size: 14px; color: var(--ink-3); }
 .footer__inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; }
-.footer__links { display: flex; gap: 18px; }
+.footer__links { display: flex; flex-wrap: wrap; gap: 8px 18px; }
 .footer a { text-decoration: none; }
 .footer a:hover { color: var(--accent); }
 
@@ -616,3 +616,26 @@ a.job__teach--link::after { margin-left: auto; }
 .legend .legend__badge { margin-top: 1px; flex: none; }
 .legend__text { display: flex; flex-direction: column; line-height: 1.35; color: var(--ink); font-weight: 500; }
 .legend__venue { margin-top: 2px; font-size: 12px; font-weight: 400; color: var(--ink-3); letter-spacing: .01em; }
+
+/* ---------- 404 ---------- */
+.page-404 main { display: flex; }
+.notfound { position: relative; overflow: hidden; flex: 1; display: flex; align-items: center; background: var(--hero-bg); color: var(--hero-ink); padding: 110px 0 120px; }
+.notfound__inner { width: 100%; }
+.notfound::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .55;
+  background-image: linear-gradient(var(--hero-line) 1px, transparent 1px), linear-gradient(90deg, var(--hero-line) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse 60% 80% at 70% 40%, #000 10%, transparent 70%);
+  -webkit-mask-image: radial-gradient(ellipse 60% 80% at 70% 40%, #000 10%, transparent 70%);
+}
+.notfound__inner { position: relative; }
+.notfound .kicker { color: #9fbde6; }
+.notfound h1 { margin-top: 16px; color: #fff; font: 500 clamp(36px, 6vw, 64px)/1.05 var(--serif); letter-spacing: -.015em; }
+.notfound__text { margin-top: 16px; max-width: 52ch; color: var(--hero-ink-2); font-size: 18px; }
+.notfound__links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 32px; }
+.notfound .btn { background: transparent; color: var(--hero-ink); border-color: rgb(255 255 255 / .28); }
+.notfound .btn:hover { border-color: #fff; color: #fff; }
+.notfound .btn--primary { background: #fff; color: #0e1d36; border-color: #fff; }
+.notfound .btn--primary:hover { background: #dfe8f5; color: #0e1d36; }
+/* language: hide content until the chosen language is applied */
+html.i18n-pending body { visibility: hidden; }

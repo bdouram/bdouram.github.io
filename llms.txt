@@ -40,3 +40,5 @@ Languages: Portuguese (native), English (fluent), Spanish (reading and writing).
 - ORCID: https://orcid.org/0000-0002-2264-1357
 - Lattes CV (Portuguese): http://lattes.cnpq.br/8349617295916200
 - YouTube: https://www.youtube.com/@bdouram
+- Google Scholar: https://scholar.google.com/citations?user=tWU6W08AAAAJ
+- GitHub: https://github.com/bdouram

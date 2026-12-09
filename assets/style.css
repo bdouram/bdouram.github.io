@@ -447,7 +447,8 @@ a.card:hover { border-color: var(--accent); box-shadow: var(--shadow); transform
 .prose { color: var(--ink-2); font-size: 16.5px; }
 .prose p + p { margin-top: 1em; }
 .prose em { color: var(--ink); }
-.two-col { max-width: 80ch; }
+.two-col { max-width: none; }
+.prose p { text-align: justify; hyphens: auto; }
 .res-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 36px; }
 .res-links .btn {
   gap: 12px; min-width: 250px; padding: 10px 18px 10px 10px; border-radius: 14px;

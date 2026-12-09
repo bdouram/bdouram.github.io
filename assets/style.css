@@ -609,3 +609,11 @@ a.job__teach--link::after { margin-left: auto; }
 .job__teach-icon--yt, .contact-card__icon--yt { color: #e62117; }
 @media (min-width: 640px) { .contact { grid-template-columns: 1fr 1fr; } }
 .contact-card__label, .contact-card__value { white-space: nowrap; }
+.flow .f-band { fill: var(--accent-soft); fill-opacity: .45; stroke: color-mix(in srgb, var(--accent) 25%, transparent); stroke-width: 1.2; }
+.flow .f-cores--sm text { font-size: 11px; }
+.flow .f-line--strong { stroke-width: 2.4; }
+.flow .f-lab--accent { fill: var(--accent); font-weight: 600; }
+.legend { align-items: flex-start; }
+.legend .legend__badge { margin-top: 1px; flex: none; }
+.legend__text { display: flex; flex-direction: column; line-height: 1.35; color: var(--ink); font-weight: 500; }
+.legend__venue { margin-top: 2px; font-size: 12px; font-weight: 400; color: var(--ink-3); letter-spacing: .01em; }

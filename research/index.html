@@ -308,73 +308,74 @@
       </div>
 
       <figure class="diagram" aria-labelledby="loop-cap">
-        <div class="diagram__scroll"><svg data-i18n-aria="rsa-loop" class="flow" viewBox="0 0 960 420" role="img" aria-label="Verification loop. The RL agent chooses a test program written in a canonical representation. The test runs on a gem5 multicore model. The execution trace feeds a state encoder, coverage analysers and a memory-consistency checker. The state signature and the coverage-based reward return to the agent.">
+        <div class="diagram__scroll"><svg data-i18n-aria="rsa-loop" class="flow" viewBox="0 0 1000 500" role="img" aria-label="Reinforcement learning approach to directed test generation. The RL agent, on top, sends an action to the environment, a gem5 simulation below it. There, the test generator turns the action into a test program for the multicore design under verification. The design's behaviour goes to coverage evaluation, which feeds the reward, to the memory-consistency checker, which flags errors, and, as an execution witness, to the state encoder, which produces the state. State and reward return to the agent.">
           <defs>
             <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 1 9 5 0 9z" class="f-head"/></marker>
             <marker id="aha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 1 9 5 0 9z" class="f-head f-head--accent"/></marker>
           </defs>
 
-          <!-- connectors -->
-          <path d="M115 150 V96 Q115 80 131 80 H286" class="f-line" marker-end="url(#ah)"/>
-          <path d="M500 80 H596" class="f-line" marker-end="url(#ah)"/>
-          <path d="M765 230 V262" class="f-line"/>
-          <path d="M395 262 H845" class="f-line"/>
-          <path d="M395 262 V286" class="f-line" marker-end="url(#ah)"/>
-          <path d="M645 262 V286" class="f-line" marker-end="url(#ah)"/>
-          <path d="M845 262 V286" class="f-line" marker-end="url(#ah)"/>
-          <path d="M290 325 H166 Q150 325 150 309 V254" class="f-line f-line--accent" marker-end="url(#aha)"/>
-          <path d="M645 360 V384 Q645 396 633 396 H102 Q90 396 90 384 V254" class="f-line f-line--accent" marker-end="url(#aha)"/>
+          <!-- environment -->
+          <rect x="24" y="250" width="952" height="236" rx="16" class="f-group"/>
+          <text x="44" y="474" class="f-grouplabel" text-anchor="start" data-i18n="rs61">Environment · gem5 simulation</text>
 
-          <!-- connector labels -->
-          <text x="200" y="70" class="f-lab" data-i18n="rs1">action</text>
-          <text x="548" y="70" class="f-lab" text-anchor="middle" data-i18n="rs2">run</text>
-          <text x="777" y="252" class="f-lab" data-i18n="rs3">execution trace</text>
-          <text x="220" y="316" class="f-lab" data-i18n="rs4">state</text>
-          <text x="370" y="385" class="f-lab" data-i18n="rs5">reward (coverage gain)</text>
+          <!-- action: agent -> test generator -> design -->
+          <path d="M670 60.0 H814.0 Q824.0 60.0 824.0 70.0 V278" class="f-line f-line--accent f-line--strong" marker-end="url(#aha)"/>
+          <text x="832.0" y="170" class="f-lab f-lab--accent" text-anchor="start" data-i18n="rs1">action</text>
+          <path d="M700 317.0 H604" class="f-line" marker-end="url(#ah)"/>
 
-          <!-- RL agent -->
-          <rect x="30" y="150" width="170" height="100" rx="10" class="f-box f-box--ink"/>
-          <text x="115" y="194" class="f-title f-title--inv" text-anchor="middle" data-i18n="rs6">RL agent</text>
-          <text x="115" y="216" class="f-sub f-sub--inv" text-anchor="middle" data-i18n="rs7">DQN policy</text>
+          <!-- design outputs -->
+          <path d="M300 419.0 H280" class="f-line" marker-end="url(#ah)"/>
+          <path d="M600 419.0 H696" class="f-line" marker-end="url(#ah)"/>
+          <path d="M360.0 282 V214" class="f-line" marker-end="url(#ah)"/>
+          <text x="368.0" y="234" class="f-lab" text-anchor="start" data-i18n="rs67">execution witness</text>
+          <path d="M158.0 384 V214" class="f-line" marker-end="url(#ah)"/>
+          <text x="166.0" y="234" class="f-lab" text-anchor="start" data-i18n="rs68">coverage</text>
 
-          <!-- Test program (contribution 1) -->
-          <rect x="290" y="40" width="210" height="80" rx="10" class="f-box f-box--accent"/>
-          <text x="395" y="74" class="f-title" text-anchor="middle" data-i18n="rs8">Test program</text>
-          <text x="395" y="96" class="f-sub" text-anchor="middle" data-i18n="rs9">canonical representation</text>
-          <circle cx="500" cy="40" r="11" class="f-badge"/><text x="500" y="44.5" class="f-badge-t" text-anchor="middle">1</text>
+          <!-- feedback to the agent -->
+          <path d="M360.0 140 V100" class="f-line f-line--accent f-line--strong" marker-end="url(#aha)"/>
+          <text x="368.0" y="124" class="f-lab f-lab--accent" text-anchor="start" data-i18n="rs4">state</text>
+          <path d="M158.0 140 V70.0 Q158.0 60.0 168.0 60.0 H326" class="f-line f-line--accent" marker-end="url(#aha)"/>
+          <text x="166.0" y="124" class="f-lab" text-anchor="start" data-i18n="rs69">reward</text>
 
-          <!-- DUV -->
-          <rect x="600" y="30" width="330" height="200" rx="10" class="f-box"/>
-          <text x="625" y="60" class="f-title" data-i18n="rs10">Design under verification</text>
-          <text x="905" y="60" class="f-sub" text-anchor="end" data-i18n="rs11">gem5</text>
-          <g class="f-cores">
-            <rect x="625" y="80" width="62" height="44" rx="6"/><text x="656" y="107" text-anchor="middle" data-i18n="rs12">Core 0</text>
-            <rect x="697" y="80" width="62" height="44" rx="6"/><text x="728" y="107" text-anchor="middle" data-i18n="rs13">Core 1</text>
-            <rect x="769" y="80" width="62" height="44" rx="6"/><text x="800" y="107" text-anchor="middle">…</text>
-            <rect x="841" y="80" width="64" height="44" rx="6"/><text x="873" y="107" text-anchor="middle" data-i18n="rs14">Core n</text>
-          </g>
-          <path d="M656 124 V140 M728 124 V140 M800 124 V140 M873 124 V140" class="f-thin"/>
-          <rect x="625" y="140" width="280" height="40" rx="6" class="f-mem"/>
-          <text x="765" y="165" class="f-sub" text-anchor="middle" data-i18n="rs15">Coherent memory hierarchy · MESI / MOESI</text>
-          <text x="765" y="210" class="f-note" text-anchor="middle" data-i18n="rs16">SPARC and ARMv8 · up to 32 cores</text>
+          <!-- agent -->
+          <rect x="330" y="24" width="340" height="72" rx="10" class="f-box f-box--ink"/>
+          <text x="500.0" y="56" class="f-title f-title--inv" text-anchor="middle" data-i18n="rs6">RL agent</text>
+          <text x="500.0" y="78" class="f-sub f-sub--inv" text-anchor="middle" data-i18n="rs7">DQN policy</text>
 
-          <!-- State encoder (contribution 2) -->
-          <rect x="290" y="290" width="210" height="70" rx="10" class="f-box f-box--accent"/>
-          <text x="395" y="320" class="f-title" text-anchor="middle" data-i18n="rs17">State encoder</text>
-          <text x="395" y="342" class="f-sub" text-anchor="middle" data-i18n="rs18">reads-from witness signature</text>
-          <circle cx="500" cy="290" r="11" class="f-badge"/><text x="500" y="294.5" class="f-badge-t" text-anchor="middle">2</text>
+          <!-- reward and state encoder -->
+          <rect x="78" y="140" width="160" height="70" rx="10" class="f-box"/>
+          <text x="158.0" y="170" class="f-title" text-anchor="middle" data-i18n="rs64">Reward</text>
+          <text x="158.0" y="192" class="f-sub" text-anchor="middle" data-i18n="rs65">coverage gain</text>
+          <rect x="250" y="140" width="220" height="70" rx="10" class="f-box f-box--accent"/>
+          <text x="360.0" y="170" class="f-title" text-anchor="middle" data-i18n="rs17">State encoder</text>
+          <text x="360.0" y="192" class="f-sub" text-anchor="middle" data-i18n="rs18">reads-from witness signature</text>
+          <circle cx="470" cy="140" r="11" class="f-badge"/><text x="470" y="144.5" class="f-badge-t" text-anchor="middle">2</text>
 
-          <!-- Analysis -->
-          <rect x="560" y="290" width="170" height="70" rx="10" class="f-box"/>
-          <text x="645" y="320" class="f-title" text-anchor="middle" data-i18n="rs19">Coverage analysers</text>
-          <text x="645" y="342" class="f-sub" text-anchor="middle" data-i18n="rs20">new behaviours observed</text>
-          <rect x="760" y="290" width="170" height="70" rx="10" class="f-box"/>
-          <text x="845" y="320" class="f-title" text-anchor="middle" data-i18n="rs21">MCM checker</text>
-          <text x="845" y="342" class="f-sub" text-anchor="middle" data-i18n="rs22">flags consistency errors</text>
+          <!-- environment blocks -->
+          <rect x="700" y="282" width="248" height="70" rx="10" class="f-box f-box--accent"/>
+          <text x="824.0" y="312" class="f-title" text-anchor="middle" data-i18n="rs62">Test generator</text>
+          <text x="824.0" y="334" class="f-sub" text-anchor="middle" data-i18n="rs9">canonical representation</text>
+          <circle cx="948" cy="282" r="11" class="f-badge"/><text x="948" y="286.5" class="f-badge-t" text-anchor="middle">1</text>
+
+          <rect x="300" y="282" width="300" height="172" rx="10" class="f-box"/>
+          <text x="450.0" y="308" class="f-title" text-anchor="middle" data-i18n="rs10">Design under verification</text>
+          <g class="f-cores f-cores--sm"><rect x="312" y="322" width="66" height="32" rx="6"/><text x="345" y="342" text-anchor="middle" data-i18n="rs12">Core 0</text><rect x="382" y="322" width="66" height="32" rx="6"/><text x="415" y="342" text-anchor="middle" data-i18n="rs13">Core 1</text><rect x="452" y="322" width="66" height="32" rx="6"/><text x="485" y="342" text-anchor="middle">…</text><rect x="522" y="322" width="66" height="32" rx="6"/><text x="555" y="342" text-anchor="middle" data-i18n="rs14">Core n</text></g>
+          <path d="M345 354 V364 M415 354 V364 M485 354 V364 M555 354 V364" class="f-thin"/>
+          <rect x="312" y="364" width="276" height="32" rx="6" class="f-mem"/>
+          <text x="450.0" y="384.5" class="f-sub" text-anchor="middle" data-i18n="rs15">Coherent memory hierarchy</text>
+          <text x="450.0" y="430" class="f-note" text-anchor="middle" data-i18n="rs16">SPARC and ARMv8 · up to 32 cores</text>
+
+          <rect x="40" y="384" width="236" height="70" rx="10" class="f-box"/>
+          <text x="158.0" y="414" class="f-title" text-anchor="middle" data-i18n="rs63">Coverage evaluation</text>
+          <text x="158.0" y="436" class="f-sub" text-anchor="middle" data-i18n="rs20">new behaviours observed</text>
+
+          <rect x="700" y="384" width="248" height="70" rx="10" class="f-box"/>
+          <text x="824.0" y="414" class="f-title" text-anchor="middle" data-i18n="rs21">MCM checker</text>
+          <text x="824.0" y="436" class="f-sub" text-anchor="middle" data-i18n="rs22">flags consistency errors</text>
         </svg></div>
         <figcaption id="loop-cap">
-          <span data-i18n="r18" class="legend"><span class="legend__badge">1</span> Action representation · ACM TODAES 2025</span>
-          <span data-i18n="r19" class="legend"><span class="legend__badge">2</span> State representation · DAC 2025</span>
+          <span data-i18n="r18" class="legend"><span class="legend__badge">1</span><span class="legend__text">Action representation<small class="legend__venue">ACM TODAES 2025</small></span></span>
+          <span data-i18n="r19" class="legend"><span class="legend__badge">2</span><span class="legend__text">State representation<small class="legend__venue">DAC 2025</small></span></span>
         </figcaption>
       </figure>
 
@@ -398,8 +399,7 @@
           <p data-i18n="r26" class="card__label">Infrastructure</p>
           <h3 data-i18n="r27">gem5 verification framework</h3>
           <p data-i18n="r28">Both generators run inside a verification framework built on the gem5 simulator, integrated with
-            memory-consistency-model checkers and several coverage analysers, across SPARC and ARMv8 targets
-            with MESI and MOESI coherence protocols.</p>
+            memory-consistency-model checkers and several coverage analysers, across SPARC and ARMv8 targets.</p>
         </article>
       </div>
       <div class="res-links">

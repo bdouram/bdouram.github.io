@@ -3,7 +3,7 @@
 > Computer engineer with a PhD in Computer Science and an MSc in Automation and Systems Engineering from the Federal University of Santa Catarina (UFSC, Brazil). Doctoral research on pre-silicon functional verification of shared-memory multicore processors using reinforcement-learning-directed test generation, published as first author in ACM TODAES and at the Design Automation Conference (DAC 2025). Currently an embedded software engineer at John Deere's R&D centre in Brazil.
 
 Also published as: Bruno D. Miranda, B. D. Miranda.
-Areas: functional verification, pre-silicon verification, Electronic Design Automation (EDA), directed and constrained-random test generation, coverage-driven verification, reinforcement learning, memory consistency models, cache coherence (MESI, MOESI), multicore architecture, gem5, real-time systems, WCET and response-time analysis, FreeRTOS, ARM Cortex-M, embedded software.
+Areas: functional verification, pre-silicon verification, Electronic Design Automation (EDA), directed and constrained-random test generation, coverage-driven verification, reinforcement learning, memory consistency models, cache coherence, multicore architecture, gem5, real-time systems, WCET and response-time analysis, FreeRTOS, ARM Cortex-M, embedded software.
 Languages: Portuguese (native), English (fluent), Spanish (reading and writing).
 
 ## Pages
@@ -21,7 +21,7 @@ Languages: Portuguese (native), English (fluent), Spanish (reading and writing).
 ## Experience
 
 - Embedded Software Engineer, John Deere (Deere & Company), Research & Development Centre, São Paulo, Brazil, Nov 2025 – present. Development and validation of embedded software for heavy-equipment platforms (planters, sprayers, tractor prototypes).
-- Doctoral Researcher, Embedded Computing Lab (ECL), UFSC, Oct 2021 – Dec 2025. RL-directed test generation for functional verification of multicore shared-memory systems; gem5-based verification framework with memory-consistency checkers and coverage analysers (SPARC and ARMv8, MESI and MOESI). Teaching assistant, INE5410 Concurrent Programming (2022–2024).
+- Doctoral Researcher, Embedded Computing Lab (ECL), UFSC, Oct 2021 – Dec 2025. RL-directed test generation for functional verification of multicore shared-memory systems; gem5-based verification framework with memory-consistency checkers and coverage analysers (SPARC and ARMv8). Teaching assistant, INE5410 Concurrent Programming (2022–2024).
 - Master's Researcher, Automation and Industrial Informatics Lab (LAI), UFSC, Feb 2019 – Sep 2021. Timing models for FreeRTOS on ARM Cortex-M4. Teaching assistant, DAS5306 Real-Time Systems (2020). Author of a FreeRTOS video course in Portuguese (18 lessons on YouTube, over 10,000 views): https://www.youtube.com/playlist?list=PLCsTEk2zbKlrjbQEZ8_4XgZa3EOOlRtok
 - Mobile Developer, Porter, Florianópolis, May 2018 – Feb 2019. React Native and Node.js.
 - Computer Engineer, ENG Soluções Tecnológicas, Campo Grande, Jan 2017 – Apr 2018.
